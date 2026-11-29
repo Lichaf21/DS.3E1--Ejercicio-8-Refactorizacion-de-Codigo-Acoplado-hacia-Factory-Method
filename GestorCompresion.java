@@ -1,0 +1,1 @@
+public class GestorCompresion { private final FabricaCompresor fabrica; public GestorCompresion(FabricaCompresor fabrica) { if (fabrica==null) throw new IllegalArgumentException("Fábrica obligatoria"); this.fabrica=fabrica; } public void comprimir(String archivo) { System.out.println(fabrica.crearCompresor().comprimir(archivo)); } }

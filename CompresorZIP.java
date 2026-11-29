@@ -1,0 +1,1 @@
+public class CompresorZIP implements Compresor { public String comprimir(String archivo) { if (archivo==null||archivo.isBlank()) throw new IllegalArgumentException("Archivo obligatorio"); return archivo+".zip"; } }
